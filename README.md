@@ -4,7 +4,7 @@ Staðbundið Ollama-spjall og Word-, Excel-, PowerPoint- og PDF-skjalagerð í l
 
 ## Setja upp á Windows
 
-1. Sæktu **Spjall-Setup-1.2.0-Windows-x64.exe** úr [v1.2.0](https://github.com/arnarsmara/spjall-desktop/releases/tag/v1.2.0).
+1. Sæktu **Spjall-Setup-1.2.1-Windows-x64.exe** úr [v1.2.1](https://github.com/arnarsmara/spjall-desktop/releases/tag/v1.2.1).
 2. Keyrðu uppsetninguna og veldu íslensku eða ensku.
 3. Ræstu **Spjall** úr Start-valmyndinni.
 4. Settu upp **Ollama fyrir Windows** ef það er ekki til staðar og sæktu módel í appinu.
@@ -23,7 +23,7 @@ Appið athugar nýjar GitHub-útgáfur einu sinni á sólarhring meðan það er
 
 ### Skjalasafn fyrir verkefni
 
-Veldu verkefnamöppu til að skrá Word- og Excel-skjöl (`.docx` og `.xlsx`). Þegar skráningu lýkur geturðu spurt um efnið í spjallinu. Veldu safn undir **Skjalasafn samtals**; valið varðveitist með samtalinu. **Endurlesa safn** uppfærir eftir breytingar. **Staða safns** sýnir villur og skrár sem voru styttar.
+Veldu verkefnamöppu til að skrá Word-, Excel- og PDF-skjöl (`.docx`, `.xlsx` og `.pdf`). Þegar skráningu lýkur geturðu spurt um efnið í spjallinu. Veldu safn undir **Skjalasafn samtals**; valið varðveitist með samtalinu. **Endurlesa safn** uppfærir eftir breytingar. **Staða safns** sýnir villur og skrár sem voru styttar.
 
 Heimildabrot við svarið sýna skrá og staðsetningu, þar á meðal Excel-blað og línur. Leitin notar orð og orðstofna og sendir takmörkuð brot, ekki öll skjölin. Excel-formúlur eru ekki endurreiknaðar. Textasafnið er staðbundið og fylgir ekki dreifingu.
 
@@ -34,6 +34,8 @@ Sex aðlagaðir skill-pakkar fylgja: Hallmark, Frontend Design, Word, Excel, Pow
 Uppsetningarskráin er ekki undirrituð með útgefandaskírteini. Windows getur birt viðvörun um óþekktan útgefanda. SHA256-gátlisti fylgir hverri Release.
 
 Leyfi fylgipakka og skill-pakka fylgja forritinu. Eldri v1.0.0 er Python-pakki og krefst sérstakrar Python-uppsetningar; nýja EXE-uppsetningin gerir það ekki.
+
+PDF: Textalag er lesið með blaðsíðunúmerum í heimildum, að hámarki 300 blaðsíður og innan almennra textamarka safnsins. Engin OCR-textagreining er innbyggð. Skannaðar síður án textalags eru ekki leitanlegar, jafnvel í PDF með öðrum textasíðum. Lykilorðsvarin PDF eru ekki lesin. Endurlesið fyrirliggjandi safn til að bæta PDF-skjölum við.
 
 
 Sæktu fulla app-pakkann úr [Releases](https://github.com/arnarsmara/spjall-desktop/releases). Sjálfvirku Source code-viðhengin eru ekki uppsetningarpakki appsins.
