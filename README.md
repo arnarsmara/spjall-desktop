@@ -4,7 +4,7 @@ Staðbundið Ollama-spjall og Word-, Excel-, PowerPoint- og PDF-skjalagerð í l
 
 ## Setja upp á Windows
 
-1. Sæktu **Spjall-Setup-1.1.0-Windows-x64.exe** úr [v1.1.0](https://github.com/arnarsmara/spjall-desktop/releases/tag/v1.1.0).
+1. Sæktu **Spjall-Setup-1.2.0-Windows-x64.exe** úr [v1.2.0](https://github.com/arnarsmara/spjall-desktop/releases/tag/v1.2.0).
 2. Keyrðu uppsetninguna og veldu íslensku eða ensku.
 3. Ræstu **Spjall** úr Start-valmyndinni.
 4. Settu upp **Ollama fyrir Windows** ef það er ekki til staðar og sæktu módel í appinu.
@@ -20,6 +20,12 @@ Samtöl og stillingar geymast í `%LOCALAPPDATA%\ArnarSpjall`. Hvorki uppsetning
 Appið athugar nýjar GitHub-útgáfur einu sinni á sólarhring meðan það er opið. Uppfærslur eru tilkynntar, en ekki settar upp sjálfkrafa. Lokaðu appinu áður en þú keyrir næstu uppsetningarskrá.
 
 ## Skill og skjöl
+
+### Skjalasafn fyrir verkefni
+
+Veldu verkefnamöppu til að skrá Word- og Excel-skjöl (`.docx` og `.xlsx`). Þegar skráningu lýkur geturðu spurt um efnið í spjallinu. Veldu safn undir **Skjalasafn samtals**; valið varðveitist með samtalinu. **Endurlesa safn** uppfærir eftir breytingar. **Staða safns** sýnir villur og skrár sem voru styttar.
+
+Heimildabrot við svarið sýna skrá og staðsetningu, þar á meðal Excel-blað og línur. Leitin notar orð og orðstofna og sendir takmörkuð brot, ekki öll skjölin. Excel-formúlur eru ekki endurreiknaðar. Textasafnið er staðbundið og fylgir ekki dreifingu.
 
 Sex aðlagaðir skill-pakkar fylgja: Hallmark, Frontend Design, Word, Excel, PowerPoint og PDF. Veldu **Skills → Setja upp** og **Sjálfvirkt skill**. Skjöl eru yfirfarin áður en þau eru vistuð í valinni möppu. Yfirfarðu alltaf líkanasvör og skjöl áður en þau eru notuð.
 
