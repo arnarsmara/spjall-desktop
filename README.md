@@ -4,7 +4,7 @@ Staðbundið Ollama-spjall og Word-, Excel-, PowerPoint- og PDF-skjalagerð í l
 
 ## Setja upp á Windows
 
-1. Sæktu **Spjall-Setup-1.3.0-Windows-x64.exe** úr [v1.3.0](https://github.com/arnarsmara/spjall-desktop/releases/tag/v1.3.0).
+1. Sæktu **Spjall-Setup-1.4.0-Windows-x64.exe** úr [v1.4.0](https://github.com/arnarsmara/spjall-desktop/releases/tag/v1.4.0).
 2. Keyrðu uppsetninguna og veldu íslensku eða ensku.
 3. Ræstu **Spjall** úr Start-valmyndinni.
 4. Settu upp **Ollama fyrir Windows** ef það er ekki til staðar og sæktu módel í appinu.
@@ -38,6 +38,14 @@ Leyfi fylgipakka og skill-pakka fylgja forritinu. Eldri v1.0.0 er Python-pakki o
 PDF og OCR: Síður án textalags eru lesnar með innbyggðri Tesseract-textagreiningu á íslensku og ensku. Vinnslan er staðbundin, engin skjöl eru send í OCR-skýjaþjónustu. Heimildir sýna blaðsíðu og (OCR). Veldu Endurlesa safn eftir uppfærsluna. OCR getur ranglesið orð, tölur og töflur; yfirfarðu mikilvægar upplýsingar í frumskjalinu. Handrit og mjög óskýrar eða rangt snúnar síður geta lesist illa. Síður sem hafa þegar textalag eru ekki OCR-greindar. Lykilorðsvarin PDF eru ekki lesin.
 
 OCR-mörk: allt að 300 PDF-síður innan almennra textamarka, 45 sekúndur á OCR-síðu og um 3 mínútna OCR-vinnsla á skjal (síðasta síða getur lokið eftir mörkin). Staða safns sýnir síður sem ekki tókst að lesa eða var sleppt. Tímabundnu PDF-afriti er eytt við venjuleg lok vinnslu; við óvænta lokun getur það setið eftir í %LOCALAPPDATA%\ArnarSpjall\ocr-work. Frumskjalið er aldrei endurskrifað.
+
+## Word-sniðmát, CSV og hönnunarleiðbeiningar
+
+Veldu **＋ Word-sniðmát / CSV** undir spjallinu. Veldu `.docx` sniðmát, `.csv` gögn, ár og kafla sem líkanið má fylla. Smelltu á **Nota í þessu samtali** og biddu um Word-skjal. Hallmark Word-hönnun leiðbeinir um skipulag; sniðmátið ræður raunverulegu útliti. Ef Anthropic Word er uppsett og virkt er það einnig valið sjálfvirkt. Yfirfarðu tillöguna og vistaðu nýtt afrit.
+
+Allar valdar CSV-línur þurfa að koma nákvæmlega einu sinni fyrir. Gildi fara beint úr CSV í tveggja dálka töflur; líkanið leggur til texta og kaflaskiptingu. Ár eru ekki færð sjálfkrafa. Sniðmát þarf Word-fyrirsagnastíla. Forsíða, myndir, haus/fótur, stílar og óvaldir kaflar haldast. Velja má að skipta út einföldum texta undir völdum fyrirsögnum, en fyrirliggjandi töflur og flóknir Word-hlutir haldast og þarf að yfirfara mögulegar tvítekningar í Word. Efnisyfirlit er merkt til uppfærslu við opnun.
+
+Forskoðun sýnir efni en er ekki nákvæm Word-síðuforskoðun. Frumskrár haldast óbreyttar. Sniðmát og CSV fylgja ekki dreifingu appsins. Hámark: 20 MB sniðmát, 1 MB CSV, 500 gagnalínur, 12 dálkar og takmarkað heildartextamagn; stærri gögn eru ekki stytt hljóðlega.
 
 
 Sæktu fulla app-pakkann úr [Releases](https://github.com/arnarsmara/spjall-desktop/releases). Sjálfvirku Source code-viðhengin eru ekki uppsetningarpakki appsins.
