@@ -4,7 +4,7 @@ Staðbundið Ollama-spjall og Word-, Excel-, PowerPoint- og PDF-skjalagerð í l
 
 ## Setja upp á Windows
 
-1. Sæktu **Spjall-Setup-1.2.1-Windows-x64.exe** úr [v1.2.1](https://github.com/arnarsmara/spjall-desktop/releases/tag/v1.2.1).
+1. Sæktu **Spjall-Setup-1.3.0-Windows-x64.exe** úr [v1.3.0](https://github.com/arnarsmara/spjall-desktop/releases/tag/v1.3.0).
 2. Keyrðu uppsetninguna og veldu íslensku eða ensku.
 3. Ræstu **Spjall** úr Start-valmyndinni.
 4. Settu upp **Ollama fyrir Windows** ef það er ekki til staðar og sæktu módel í appinu.
@@ -35,7 +35,9 @@ Uppsetningarskráin er ekki undirrituð með útgefandaskírteini. Windows getur
 
 Leyfi fylgipakka og skill-pakka fylgja forritinu. Eldri v1.0.0 er Python-pakki og krefst sérstakrar Python-uppsetningar; nýja EXE-uppsetningin gerir það ekki.
 
-PDF: Textalag er lesið með blaðsíðunúmerum í heimildum, að hámarki 300 blaðsíður og innan almennra textamarka safnsins. Engin OCR-textagreining er innbyggð. Skannaðar síður án textalags eru ekki leitanlegar, jafnvel í PDF með öðrum textasíðum. Lykilorðsvarin PDF eru ekki lesin. Endurlesið fyrirliggjandi safn til að bæta PDF-skjölum við.
+PDF og OCR: Síður án textalags eru lesnar með innbyggðri Tesseract-textagreiningu á íslensku og ensku. Vinnslan er staðbundin, engin skjöl eru send í OCR-skýjaþjónustu. Heimildir sýna blaðsíðu og (OCR). Veldu Endurlesa safn eftir uppfærsluna. OCR getur ranglesið orð, tölur og töflur; yfirfarðu mikilvægar upplýsingar í frumskjalinu. Handrit og mjög óskýrar eða rangt snúnar síður geta lesist illa. Síður sem hafa þegar textalag eru ekki OCR-greindar. Lykilorðsvarin PDF eru ekki lesin.
+
+OCR-mörk: allt að 300 PDF-síður innan almennra textamarka, 45 sekúndur á OCR-síðu og um 3 mínútna OCR-vinnsla á skjal (síðasta síða getur lokið eftir mörkin). Staða safns sýnir síður sem ekki tókst að lesa eða var sleppt. Tímabundnu PDF-afriti er eytt við venjuleg lok vinnslu; við óvænta lokun getur það setið eftir í %LOCALAPPDATA%\ArnarSpjall\ocr-work. Frumskjalið er aldrei endurskrifað.
 
 
 Sæktu fulla app-pakkann úr [Releases](https://github.com/arnarsmara/spjall-desktop/releases). Sjálfvirku Source code-viðhengin eru ekki uppsetningarpakki appsins.
