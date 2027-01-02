@@ -4,7 +4,7 @@ Staðbundið Ollama-spjall og Word-, Excel-, PowerPoint- og PDF-skjalagerð í l
 
 ## Setja upp á Windows
 
-1. Sæktu **Spjall-Setup-1.4.0-Windows-x64.exe** úr [v1.4.0](https://github.com/arnarsmara/spjall-desktop/releases/tag/v1.4.0).
+1. Sæktu **Spjall-Setup-1.5.0-Windows-x64.exe** úr [v1.5.0](https://github.com/arnarsmara/spjall-desktop/releases/tag/v1.5.0).
 2. Keyrðu uppsetninguna og veldu íslensku eða ensku.
 3. Ræstu **Spjall** úr Start-valmyndinni.
 4. Settu upp **Ollama fyrir Windows** ef það er ekki til staðar og sæktu módel í appinu.
@@ -46,6 +46,16 @@ Veldu **＋ Word-sniðmát / CSV** undir spjallinu. Veldu `.docx` sniðmát, `.c
 Allar valdar CSV-línur þurfa að koma nákvæmlega einu sinni fyrir. Gildi fara beint úr CSV í tveggja dálka töflur; líkanið leggur til texta og kaflaskiptingu. Ár eru ekki færð sjálfkrafa. Sniðmát þarf Word-fyrirsagnastíla. Forsíða, myndir, haus/fótur, stílar og óvaldir kaflar haldast. Velja má að skipta út einföldum texta undir völdum fyrirsögnum, en fyrirliggjandi töflur og flóknir Word-hlutir haldast og þarf að yfirfara mögulegar tvítekningar í Word. Efnisyfirlit er merkt til uppfærslu við opnun.
 
 Forskoðun sýnir efni en er ekki nákvæm Word-síðuforskoðun. Frumskrár haldast óbreyttar. Sniðmát og CSV fylgja ekki dreifingu appsins. Hámark: 20 MB sniðmát, 1 MB CSV, 500 gagnalínur, 12 dálkar og takmarkað heildartextamagn; stærri gögn eru ekki stytt hljóðlega.
+
+## DeepSeek Harness
+
+Veldu **DeepSeek Harness** í Spjall, veldu uppsett Ollama-módel og smelltu á **Ræsa og opna**. Sérstakt Harness-vafraviðmót opnast. Veldu eigin möppu undir **Workspaces** þar; fyrsta ræsing býr til tóma möppu í sérstöku gagnasvæði Spjall. **Opna aftur** opnar viðmótið og **Stöðva Harness** stöðvar keyrsluna. Lokun Spjall stöðvar einnig Harness og undirferli þess.
+
+Opinber Windows-keyrsla DeepSeek Harness **0.3.0-rc.2** fylgir uppsetningunni ásamt innbyggðu Node-umhverfi. Þetta er valfrjáls forskoðunarútgáfa með verkfæraköllum og skráavinnu. Ollama-líkanið þarf að styðja verkfæraköll; gæði ráðast af líkani og vélbúnaði. Opinber verkefnissíða: https://github.com/deepseek-ai/deepseek-harness
+
+Sjálfgefið notar Harness staðbundið Ollama, `workspace-write` og samþykktarbeiðnir. Sending samtalaskráa til DeepSeek og mæligagna er óvirk. Yfirfarðu leyfisbeiðnir í Harness. Breytingar á stillingum innan Harness geta breytt líkani, veitanda og heimildum; þær eru ekki yfirskrifaðar í prófíl þess.
+
+Samtöl, skjalasafn, skill og Word-sniðmát úr Spjall flytjast ekki sjálfkrafa yfir. Word/Excel/PDF-vinnsla Spjall helst í venjulega viðmótinu. Viðbótar Office/Python-verkfæri Harness fylgja ekki þessum pakka. Harness-gögn geymast í `%LOCALAPPDATA%\ArnarSpjall\deepseek-harness` og fylgja aldrei dreifingu.
 
 
 Sæktu fulla app-pakkann úr [Releases](https://github.com/arnarsmara/spjall-desktop/releases). Sjálfvirku Source code-viðhengin eru ekki uppsetningarpakki appsins.
